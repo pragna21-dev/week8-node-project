@@ -4,7 +4,7 @@ async function checkPassword() {
   const password = "pragna123";
 
   // Generate password hash
-  const hashedPassword = await bcrypt.hash(password, 10);
+  const hashedPassword = await bcrypt.hash(password, 10); //salt/cost
 
   console.log("Original Password:", password);
   console.log("Hashed Password:", hashedPassword);
